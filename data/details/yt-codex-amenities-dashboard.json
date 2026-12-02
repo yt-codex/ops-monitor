@@ -9,11 +9,11 @@
   "app_url": "https://yt-codex.github.io/amenities-dashboard/web/",
   "status": "OK",
   "severity": "OK",
-  "last_run_time": "2026-11-01T05:54:35Z",
+  "last_run_time": "2026-12-01T15:56:37Z",
   "duration_seconds": 0.0,
   "duration_human": "0s",
-  "freshness_lag_seconds": 2678953.581402,
-  "freshness_lag_human": "31d 0h",
+  "freshness_lag_seconds": 5307074.600363,
+  "freshness_lag_human": "61d 10h",
   "max_date": "2026-10-01T05:45:23Z",
   "schema_version": "1.0",
   "schema_hash": "641d6de65cd68382d614dcb72f59b401b7be2ddce1cae5221dc8b44b81275ab1",
@@ -73,33 +73,33 @@
   "artifact_links": [
     {
       "label": "workflow_run",
-      "url": "https://github.com/yt-codex/amenities-dashboard/actions/runs/41278696133"
+      "url": "https://github.com/yt-codex/amenities-dashboard/actions/runs/46685108670"
     },
     {
       "label": "denoms_index",
-      "url": "https://github.com/yt-codex/amenities-dashboard/blob/90b9192c4c80877cfdb2fa33849a9af3aa98eb88/web/data/denoms_index.json"
+      "url": "https://github.com/yt-codex/amenities-dashboard/blob/12c1e1be20dfbb2e51ab583cd672a6c186529350/web/data/denoms_index.json"
     },
     {
       "label": "amenities_index",
-      "url": "https://github.com/yt-codex/amenities-dashboard/blob/90b9192c4c80877cfdb2fa33849a9af3aa98eb88/web/data/amenities_index.json"
+      "url": "https://github.com/yt-codex/amenities-dashboard/blob/12c1e1be20dfbb2e51ab583cd672a6c186529350/web/data/amenities_index.json"
     },
     {
       "label": "ops_probe",
-      "url": "https://github.com/yt-codex/amenities-dashboard/blob/90b9192c4c80877cfdb2fa33849a9af3aa98eb88/ops/probe.json"
+      "url": "https://github.com/yt-codex/amenities-dashboard/blob/12c1e1be20dfbb2e51ab583cd672a6c186529350/ops/probe.json"
     }
   ],
   "meta": {
     "repo": "yt-codex/amenities-dashboard",
-    "run_id": "41278696133",
-    "run_url": "https://github.com/yt-codex/amenities-dashboard/actions/runs/41278696133",
+    "run_id": "46685108670",
+    "run_url": "https://github.com/yt-codex/amenities-dashboard/actions/runs/46685108670",
     "workflow": "Refresh Dashboard Data",
     "job": "refresh",
-    "sha": "90b9192c4c80877cfdb2fa33849a9af3aa98eb88"
+    "sha": "12c1e1be20dfbb2e51ab583cd672a6c186529350"
   },
   "baseline_duration_seconds": 88.0,
   "baseline_duration_sample_count": 4,
   "detail_page": "yt-codex-amenities-dashboard.html",
   "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-amenities-dashboard.html",
   "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-  "generated_at": "2026-12-01T07:53:08Z"
+  "generated_at": "2026-12-02T14:36:37Z"
 }
