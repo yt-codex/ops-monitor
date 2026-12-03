@@ -9,12 +9,12 @@
   "app_url": null,
   "status": "OK",
   "severity": "OK",
-  "last_run_time": "2026-12-02T14:23:51Z",
+  "last_run_time": "2026-12-03T18:46:00Z",
   "duration_seconds": 1.0,
   "duration_human": "1s",
   "freshness_lag_seconds": 0.0,
   "freshness_lag_human": "0s",
-  "max_date": "2026-12-03T13:30:00Z",
+  "max_date": "2026-12-07T10:30:00Z",
   "schema_version": null,
   "schema_hash": "2e96cafdf4be8a680ec81d8f78df42396b32092652e431340c9141cab74c7b61",
   "row_counts": {
@@ -52,13 +52,13 @@
     {
       "name": "telegram_send_success_rate",
       "status": "OK",
-      "detail": "Alerts disabled by runtime configuration; Telegram send skipped.",
+      "detail": "No alert generated; Telegram send not required.",
       "metric": 1.0
     },
     {
       "name": "state_persisted",
       "status": "OK",
-      "detail": "No state write required because alerts were disabled.",
+      "detail": "No state write required because signal did not trigger.",
       "metric": 1.0
     }
   ],
@@ -67,20 +67,20 @@
   "artifact_links": [
     {
       "label": "workflow_run",
-      "url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/46902045557"
+      "url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47177454435"
     }
   ],
   "meta": {
-    "run_id": "46902045557",
-    "run_url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/46902045557",
+    "run_id": "47177454435",
+    "run_url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47177454435",
     "workflow": "Scheduled Ops Probe",
     "job": "run-and-emit-probe",
-    "sha": "4599ec816ca5ccb6100706c13f3d72235bbbc8ac"
+    "sha": "c8626d947da1e78b576f9093f8bdc38c198c81cb"
   },
   "baseline_duration_seconds": null,
   "baseline_duration_sample_count": 0,
   "detail_page": "yt-codex-prize-alert-telegram.html",
   "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-prize-alert-telegram.html",
   "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-  "generated_at": "2026-12-02T14:36:37Z"
+  "generated_at": "2026-12-03T19:01:19Z"
 }
