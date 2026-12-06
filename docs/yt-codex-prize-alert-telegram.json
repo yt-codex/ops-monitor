@@ -9,9 +9,9 @@
   "app_url": null,
   "status": "OK",
   "severity": "OK",
-  "last_run_time": "2026-12-05T23:10:34Z",
-  "duration_seconds": 1.0,
-  "duration_human": "1s",
+  "last_run_time": "2026-12-06T23:17:15Z",
+  "duration_seconds": 2.0,
+  "duration_human": "2s",
   "freshness_lag_seconds": 0.0,
   "freshness_lag_human": "0s",
   "max_date": "2026-12-07T10:30:00Z",
@@ -67,20 +67,20 @@
   "artifact_links": [
     {
       "label": "workflow_run",
-      "url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47580955987"
+      "url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47715251651"
     }
   ],
   "meta": {
-    "run_id": "47580955987",
-    "run_url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47580955987",
+    "run_id": "47715251651",
+    "run_url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/47715251651",
     "workflow": "Scheduled Ops Probe",
     "job": "run-and-emit-probe",
-    "sha": "e33dc810de55b8ea210e923a05b3a2e5632eae6d"
+    "sha": "5ee48a3e24165afac7fb5a595e5077c0af7995c5"
   },
   "baseline_duration_seconds": null,
   "baseline_duration_sample_count": 0,
   "detail_page": "yt-codex-prize-alert-telegram.html",
   "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-prize-alert-telegram.html",
   "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-  "generated_at": "2026-12-05T23:26:33Z"
+  "generated_at": "2026-12-06T23:37:34Z"
 }
