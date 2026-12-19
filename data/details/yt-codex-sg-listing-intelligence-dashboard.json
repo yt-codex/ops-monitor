@@ -9,61 +9,61 @@
   "app_url": "https://yt-codex.github.io/sg-listing-intelligence-dashboard/",
   "status": "WARN",
   "severity": "WARN",
-  "last_run_time": "2026-12-16T01:18:15Z",
+  "last_run_time": "2026-12-19T20:13:31Z",
   "duration_seconds": null,
   "duration_human": "n/a",
-  "freshness_lag_seconds": 350295.974235,
-  "freshness_lag_human": "4d 1h",
-  "max_date": "2026-12-12",
+  "freshness_lag_seconds": 72811.515153,
+  "freshness_lag_human": "20h 13m",
+  "max_date": "2026-12-19",
   "schema_version": "1.0",
   "schema_hash": "171012b43f8b28145b90e6a4c59d5b1a88920c816ac11d75caf51e9edf68bb8a",
   "row_counts": {
-    "weeks": 34,
-    "market": 204,
-    "regions": 2040,
-    "districts": 5550,
-    "projects": 5028,
-    "projectTrends": 16230,
-    "priceCuts": 13805,
-    "duplicates": 5012,
-    "agents": 6070,
-    "sourceWeekQuality": 68
+    "weeks": 35,
+    "market": 210,
+    "regions": 2100,
+    "districts": 5710,
+    "projects": 5207,
+    "projectTrends": 17095,
+    "priceCuts": 14245,
+    "duplicates": 5162,
+    "agents": 6277,
+    "sourceWeekQuality": 70
   },
   "key_checks": [
     {
       "name": "latest week manifest",
       "status": "OK",
-      "detail": "latest week is sg-week-2026-12-12"
+      "detail": "latest week is sg-week-2026-12-19"
     },
     {
       "name": "snapshot freshness",
       "status": "OK",
-      "detail": "latest snapshot date is 2026-12-12",
-      "metric": 4.05
+      "detail": "latest snapshot date is 2026-12-19",
+      "metric": 0.84
     },
     {
       "name": "market rows",
       "status": "OK",
-      "detail": "204 rows exported",
-      "metric": 204
+      "detail": "210 rows exported",
+      "metric": 210
     },
     {
       "name": "districts rows",
       "status": "OK",
-      "detail": "5,550 rows exported",
-      "metric": 5550
+      "detail": "5,710 rows exported",
+      "metric": 5710
     },
     {
       "name": "projects rows",
       "status": "OK",
-      "detail": "5,028 rows exported",
-      "metric": 5028
+      "detail": "5,207 rows exported",
+      "metric": 5207
     },
     {
       "name": "projectTrends rows",
       "status": "OK",
-      "detail": "16,230 rows exported",
-      "metric": 16230
+      "detail": "17,095 rows exported",
+      "metric": 17095
     },
     {
       "name": "lazy data shards",
@@ -73,8 +73,8 @@
     {
       "name": "initial payload budget",
       "status": "OK",
-      "detail": "2,261,833 raw bytes; budget 2,500,000",
-      "metric": 2261833
+      "detail": "2,258,522 raw bytes; budget 2,500,000",
+      "metric": 2258522
     },
     {
       "name": "market inference comparability",
@@ -104,8 +104,8 @@
   "meta": {
     "repo": "yt-codex/sg-listing-intelligence-dashboard",
     "dashboard_url": "https://yt-codex.github.io/sg-listing-intelligence-dashboard/",
-    "latest_week": "sg-week-2026-12-12",
-    "built_at_utc": "2026-12-16 01:17:29",
+    "latest_week": "sg-week-2026-12-19",
+    "built_at_utc": "2026-12-19 20:12:43",
     "source_path": null
   },
   "baseline_duration_seconds": null,
@@ -113,5 +113,5 @@
   "detail_page": "yt-codex-sg-listing-intelligence-dashboard.html",
   "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-sg-listing-intelligence-dashboard.html",
   "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-  "generated_at": "2026-12-18T21:17:07Z"
+  "generated_at": "2026-12-19T20:29:26Z"
 }
