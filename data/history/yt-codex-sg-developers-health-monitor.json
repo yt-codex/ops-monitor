@@ -1,15 +1,5 @@
 [
   {
-    "captured_at": "2026-11-12T22:50:38Z",
-    "last_run_time": "2026-11-12T13:30:43Z",
-    "status": "OK",
-    "severity": "OK",
-    "duration_seconds": null,
-    "freshness_lag_seconds": 56.0,
-    "schema_hash": "0b629f97c89e00bcada6b0c42b7663bd537b5bf955e6931d6a3857c6cb2f79c9",
-    "top_warning": "None"
-  },
-  {
     "captured_at": "2026-11-13T22:49:54Z",
     "last_run_time": "2026-11-13T12:47:18Z",
     "status": "OK",
@@ -398,5 +388,15 @@
     "freshness_lag_seconds": 90.0,
     "schema_hash": "3a3a554e93ada6d4f6cf74a67396e82fbb1bdc7dd71cc1362dce89eb73e33471",
     "top_warning": "news.feed_health: 1/12 feeds failed"
+  },
+  {
+    "captured_at": "2026-12-23T22:08:25Z",
+    "last_run_time": "2026-12-23T12:00:27Z",
+    "status": "OK",
+    "severity": "OK",
+    "duration_seconds": null,
+    "freshness_lag_seconds": 99.0,
+    "schema_hash": "f838c3941aa6a4c8261e6caf6cb4482286dc50c3bba274eccaa737262801aff6",
+    "top_warning": "None"
   }
 ]
