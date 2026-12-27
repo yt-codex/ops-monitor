@@ -7,63 +7,63 @@
   "probe_path": "ops/probe.json",
   "probe_source_url": "https://github.com/yt-codex/sg-listing-intelligence-dashboard/blob/main/ops/probe.json",
   "app_url": "https://yt-codex.github.io/sg-listing-intelligence-dashboard/",
-  "status": "WARN",
-  "severity": "WARN",
-  "last_run_time": "2026-12-19T20:13:31Z",
+  "status": "OK",
+  "severity": "OK",
+  "last_run_time": "2026-12-27T04:14:11Z",
   "duration_seconds": null,
   "duration_human": "n/a",
-  "freshness_lag_seconds": 72811.515153,
-  "freshness_lag_human": "20h 13m",
-  "max_date": "2026-12-19",
+  "freshness_lag_seconds": 101651.372295,
+  "freshness_lag_human": "1d 4h",
+  "max_date": "2026-12-26",
   "schema_version": "1.0",
   "schema_hash": "171012b43f8b28145b90e6a4c59d5b1a88920c816ac11d75caf51e9edf68bb8a",
   "row_counts": {
-    "weeks": 35,
-    "market": 210,
-    "regions": 2100,
-    "districts": 5710,
-    "projects": 5207,
-    "projectTrends": 17095,
-    "priceCuts": 14245,
-    "duplicates": 5162,
-    "agents": 6277,
-    "sourceWeekQuality": 70
+    "weeks": 36,
+    "market": 216,
+    "regions": 2159,
+    "districts": 5869,
+    "projects": 5358,
+    "projectTrends": 17827,
+    "priceCuts": 14691,
+    "duplicates": 5312,
+    "agents": 6480,
+    "sourceWeekQuality": 72
   },
   "key_checks": [
     {
       "name": "latest week manifest",
       "status": "OK",
-      "detail": "latest week is sg-week-2026-12-19"
+      "detail": "latest week is sg-week-2026-12-26"
     },
     {
       "name": "snapshot freshness",
       "status": "OK",
-      "detail": "latest snapshot date is 2026-12-19",
-      "metric": 0.84
+      "detail": "latest snapshot date is 2026-12-26",
+      "metric": 1.18
     },
     {
       "name": "market rows",
       "status": "OK",
-      "detail": "210 rows exported",
-      "metric": 210
+      "detail": "216 rows exported",
+      "metric": 216
     },
     {
       "name": "districts rows",
       "status": "OK",
-      "detail": "5,710 rows exported",
-      "metric": 5710
+      "detail": "5,869 rows exported",
+      "metric": 5869
     },
     {
       "name": "projects rows",
       "status": "OK",
-      "detail": "5,207 rows exported",
-      "metric": 5207
+      "detail": "5,358 rows exported",
+      "metric": 5358
     },
     {
       "name": "projectTrends rows",
       "status": "OK",
-      "detail": "17,095 rows exported",
-      "metric": 17095
+      "detail": "17,827 rows exported",
+      "metric": 17827
     },
     {
       "name": "lazy data shards",
@@ -73,13 +73,13 @@
     {
       "name": "initial payload budget",
       "status": "OK",
-      "detail": "2,258,522 raw bytes; budget 2,500,000",
-      "metric": 2258522
+      "detail": "2,254,968 raw bytes; budget 2,500,000",
+      "metric": 2254968
     },
     {
       "name": "market inference comparability",
-      "status": "WARN",
-      "detail": "Weekly cut-rate direction suppressed for RENT, SALE"
+      "status": "OK",
+      "detail": "Consecutive observed weekly comparison windows available; portal completeness unverified"
     },
     {
       "name": "static app assets",
@@ -87,10 +87,8 @@
       "detail": "index.html and app.js are present"
     }
   ],
-  "warnings": [
-    "Operational refresh succeeded, but weekly rate interpretation is restricted by coverage or comparison gaps"
-  ],
-  "top_warning": "Operational refresh succeeded, but weekly rate interpretation is restricted by coverage or comparison gaps",
+  "warnings": [],
+  "top_warning": "None",
   "artifact_links": [
     {
       "label": "dashboard",
@@ -104,8 +102,8 @@
   "meta": {
     "repo": "yt-codex/sg-listing-intelligence-dashboard",
     "dashboard_url": "https://yt-codex.github.io/sg-listing-intelligence-dashboard/",
-    "latest_week": "sg-week-2026-12-19",
-    "built_at_utc": "2026-12-19 20:12:43",
+    "latest_week": "sg-week-2026-12-26",
+    "built_at_utc": "2026-12-27 04:13:21",
     "source_path": null
   },
   "baseline_duration_seconds": null,
@@ -113,5 +111,5 @@
   "detail_page": "yt-codex-sg-listing-intelligence-dashboard.html",
   "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-sg-listing-intelligence-dashboard.html",
   "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-  "generated_at": "2026-12-26T21:03:30Z"
+  "generated_at": "2026-12-27T21:34:08Z"
 }

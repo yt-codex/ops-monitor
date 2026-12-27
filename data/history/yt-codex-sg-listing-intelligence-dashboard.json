@@ -1,15 +1,5 @@
 [
   {
-    "captured_at": "2026-06-17T19:46:43Z",
-    "last_run_time": "2026-06-17T18:36:57Z",
-    "status": "OK",
-    "severity": "OK",
-    "duration_seconds": null,
-    "freshness_lag_seconds": 412617.290642,
-    "schema_hash": "c34743a74bddf0e6c1ae90e0590a32ca285d963235867fd6222e1cfd3f06e138",
-    "top_warning": "None"
-  },
-  {
     "captured_at": "2026-06-18T19:51:59Z",
     "last_run_time": "2026-06-18T18:38:24Z",
     "status": "OK",
@@ -398,5 +388,15 @@
     "freshness_lag_seconds": 72811.515153,
     "schema_hash": "171012b43f8b28145b90e6a4c59d5b1a88920c816ac11d75caf51e9edf68bb8a",
     "top_warning": "Operational refresh succeeded, but weekly rate interpretation is restricted by coverage or comparison gaps"
+  },
+  {
+    "captured_at": "2026-12-27T21:34:08Z",
+    "last_run_time": "2026-12-27T04:14:11Z",
+    "status": "OK",
+    "severity": "OK",
+    "duration_seconds": null,
+    "freshness_lag_seconds": 101651.372295,
+    "schema_hash": "171012b43f8b28145b90e6a4c59d5b1a88920c816ac11d75caf51e9edf68bb8a",
+    "top_warning": "None"
   }
 ]
