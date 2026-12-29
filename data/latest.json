@@ -1,14 +1,136 @@
 {
-  "generated_at": "2026-12-29T01:14:16Z",
+  "generated_at": "2026-12-29T22:49:19Z",
   "dashboard_base_url": "https://yt-codex.github.io/ops-monitor/",
   "dashboard_url": "https://yt-codex.github.io/ops-monitor/",
   "repo_count": 5,
   "counts": {
-    "OK": 5,
-    "WARN": 0,
+    "OK": 4,
+    "WARN": 1,
     "FAIL": 0
   },
   "repos": [
+    {
+      "slug": "yt-codex-enbloc-morning-digest",
+      "owner": "yt-codex",
+      "repo": "enbloc-morning-digest",
+      "full_name": "yt-codex/enbloc-morning-digest",
+      "branch": "main",
+      "probe_path": "ops/probe.json",
+      "probe_source_url": "https://github.com/yt-codex/enbloc-morning-digest/blob/main/ops/probe.json",
+      "app_url": null,
+      "status": "WARN",
+      "severity": "WARN",
+      "last_run_time": "2026-12-29T07:31:09Z",
+      "duration_seconds": 1.0,
+      "duration_human": "1s",
+      "freshness_lag_seconds": 1944.0,
+      "freshness_lag_human": "32m 24s",
+      "max_date": "2026-12-29T06:58:45Z",
+      "schema_version": null,
+      "schema_hash": "73e6ec3b9f5b9fe590f318fae5b6ad940d75a33827b1b36f7ea4646af8f939bd",
+      "row_counts": {
+        "alert_eligible": 0,
+        "email_sent": 0,
+        "inserted": 0,
+        "matches": 0,
+        "non_empty_feed_count": 7,
+        "total_feed_items_seen": 131
+      },
+      "key_checks": [
+        {
+          "name": "digest_execution",
+          "status": "OK",
+          "detail": "digest workload completed without execution failure",
+          "metric": {
+            "digest_failed": false,
+            "exit_code": 0
+          }
+        },
+        {
+          "name": "feed_fetch_success_rate",
+          "status": "WARN",
+          "detail": "1 feed(s) failed to fetch or parse",
+          "metric": {
+            "fail_threshold": 0.6,
+            "failure_count": 1,
+            "success_count": 7,
+            "success_rate": 0.875,
+            "total_feeds": 8
+          }
+        },
+        {
+          "name": "non_empty_feeds",
+          "status": "OK",
+          "detail": "1 feed(s) returned zero items; treated as normal variability",
+          "metric": {
+            "non_empty_feed_count": 7,
+            "total_feeds": 8
+          }
+        },
+        {
+          "name": "feed_required_fields",
+          "status": "OK",
+          "detail": "required fields present in sampled entries",
+          "metric": {
+            "issue_count": 0,
+            "issues": []
+          }
+        },
+        {
+          "name": "google_news_resolution",
+          "status": "OK",
+          "detail": "no Google News rows inserted in this run",
+          "metric": {
+            "failure": 0,
+            "fallback": 0,
+            "success": 0
+          }
+        },
+        {
+          "name": "article_fetch",
+          "status": "OK",
+          "detail": "no matched items in this run",
+          "metric": {
+            "failure": 0,
+            "success": 0
+          }
+        },
+        {
+          "name": "schema_fingerprint",
+          "status": "OK",
+          "detail": "schema comparison skipped because one or more feeds returned zero items",
+          "metric": {
+            "previous_schema_hash": "0e43544a1dc88a641091cbfbaca979a1fbc9efb001ec604e8bf98843a1c96229",
+            "schema_changed": false,
+            "schema_hash": "73e6ec3b9f5b9fe590f318fae5b6ad940d75a33827b1b36f7ea4646af8f939bd",
+            "schema_sample_complete": false
+          }
+        }
+      ],
+      "warnings": [
+        "1 feed(s) failed to fetch or parse"
+      ],
+      "top_warning": "1 feed(s) failed to fetch or parse",
+      "artifact_links": [
+        {
+          "label": "GitHub Actions Run",
+          "url": "https://github.com/yt-codex/enbloc-morning-digest/actions/runs/52473382898"
+        }
+      ],
+      "meta": {
+        "repo": "yt-codex/enbloc-morning-digest",
+        "run_attempt": "1",
+        "run_id": "52473382898",
+        "sha": "e70a49e92e6348ff1aa155ef982fcc9a64a7f5d1",
+        "workflow": "Daily En-Bloc Digest"
+      },
+      "baseline_duration_seconds": 36.0,
+      "baseline_duration_sample_count": 13,
+      "detail_page": "yt-codex-enbloc-morning-digest.html",
+      "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-enbloc-morning-digest.html",
+      "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
+      "generated_at": "2026-12-29T22:49:19Z"
+    },
     {
       "slug": "yt-codex-amenities-dashboard",
       "owner": "yt-codex",
@@ -112,127 +234,7 @@
       "detail_page": "yt-codex-amenities-dashboard.html",
       "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-amenities-dashboard.html",
       "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-      "generated_at": "2026-12-29T01:14:16Z"
-    },
-    {
-      "slug": "yt-codex-enbloc-morning-digest",
-      "owner": "yt-codex",
-      "repo": "enbloc-morning-digest",
-      "full_name": "yt-codex/enbloc-morning-digest",
-      "branch": "main",
-      "probe_path": "ops/probe.json",
-      "probe_source_url": "https://github.com/yt-codex/enbloc-morning-digest/blob/main/ops/probe.json",
-      "app_url": null,
-      "status": "OK",
-      "severity": "OK",
-      "last_run_time": "2026-12-29T00:59:11Z",
-      "duration_seconds": 33.0,
-      "duration_human": "33s",
-      "freshness_lag_seconds": 1401.0,
-      "freshness_lag_human": "23m 21s",
-      "max_date": "2026-12-29T00:35:50Z",
-      "schema_version": null,
-      "schema_hash": "0e43544a1dc88a641091cbfbaca979a1fbc9efb001ec604e8bf98843a1c96229",
-      "row_counts": {
-        "alert_eligible": 90,
-        "email_sent": 1,
-        "inserted": 216,
-        "matches": 0,
-        "non_empty_feed_count": 8,
-        "total_feed_items_seen": 177
-      },
-      "key_checks": [
-        {
-          "name": "digest_execution",
-          "status": "OK",
-          "detail": "digest workload completed without execution failure",
-          "metric": {
-            "digest_failed": false,
-            "exit_code": 0
-          }
-        },
-        {
-          "name": "feed_fetch_success_rate",
-          "status": "OK",
-          "detail": "all configured feeds fetched successfully",
-          "metric": {
-            "fail_threshold": 0.6,
-            "failure_count": 0,
-            "success_count": 8,
-            "success_rate": 1.0,
-            "total_feeds": 8
-          }
-        },
-        {
-          "name": "non_empty_feeds",
-          "status": "OK",
-          "detail": "all feeds returned at least one item",
-          "metric": {
-            "non_empty_feed_count": 8,
-            "total_feeds": 8
-          }
-        },
-        {
-          "name": "feed_required_fields",
-          "status": "OK",
-          "detail": "required fields present in sampled entries",
-          "metric": {
-            "issue_count": 0,
-            "issues": []
-          }
-        },
-        {
-          "name": "google_news_resolution",
-          "status": "OK",
-          "detail": "Google News URLs resolved without fallback",
-          "metric": {
-            "failure": 0,
-            "fallback": 0,
-            "success": 100
-          }
-        },
-        {
-          "name": "article_fetch",
-          "status": "OK",
-          "detail": "article fetch succeeded for 10 matched item(s); 80 missing fetched article body/date",
-          "metric": {
-            "failure": 80,
-            "success": 10
-          }
-        },
-        {
-          "name": "schema_fingerprint",
-          "status": "OK",
-          "detail": "schema hash unchanged from previous probe",
-          "metric": {
-            "previous_schema_hash": "0e43544a1dc88a641091cbfbaca979a1fbc9efb001ec604e8bf98843a1c96229",
-            "schema_changed": false,
-            "schema_hash": "0e43544a1dc88a641091cbfbaca979a1fbc9efb001ec604e8bf98843a1c96229",
-            "schema_sample_complete": true
-          }
-        }
-      ],
-      "warnings": [],
-      "top_warning": "None",
-      "artifact_links": [
-        {
-          "label": "GitHub Actions Run",
-          "url": "https://github.com/yt-codex/enbloc-morning-digest/actions/runs/52421164674"
-        }
-      ],
-      "meta": {
-        "repo": "yt-codex/enbloc-morning-digest",
-        "run_attempt": "1",
-        "run_id": "52421164674",
-        "sha": "4b50b12b4e6779abfcf18dd50fa8c474d737f017",
-        "workflow": "Daily En-Bloc Digest"
-      },
-      "baseline_duration_seconds": 37.0,
-      "baseline_duration_sample_count": 12,
-      "detail_page": "yt-codex-enbloc-morning-digest.html",
-      "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-enbloc-morning-digest.html",
-      "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-      "generated_at": "2026-12-29T01:14:16Z"
+      "generated_at": "2026-12-29T22:49:19Z"
     },
     {
       "slug": "yt-codex-prize-alert-telegram",
@@ -245,9 +247,9 @@
       "app_url": null,
       "status": "OK",
       "severity": "OK",
-      "last_run_time": "2026-12-29T01:02:54Z",
-      "duration_seconds": 2.0,
-      "duration_human": "2s",
+      "last_run_time": "2026-12-29T22:40:56Z",
+      "duration_seconds": 1.0,
+      "duration_human": "1s",
       "freshness_lag_seconds": 0.0,
       "freshness_lag_human": "0s",
       "max_date": "2027-01-01T13:30:00Z",
@@ -303,22 +305,22 @@
       "artifact_links": [
         {
           "label": "workflow_run",
-          "url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/52421770270"
+          "url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/52629513273"
         }
       ],
       "meta": {
-        "run_id": "52421770270",
-        "run_url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/52421770270",
+        "run_id": "52629513273",
+        "run_url": "https://github.com/yt-codex/prize-alert-telegram/actions/runs/52629513273",
         "workflow": "Scheduled Ops Probe",
         "job": "run-and-emit-probe",
-        "sha": "bccca83bedc8a3a87baa0162038de99903217c9f"
+        "sha": "b2fe5c3905b8ce9baa9ed453e2acfbb87f733ea9"
       },
       "baseline_duration_seconds": null,
       "baseline_duration_sample_count": 0,
       "detail_page": "yt-codex-prize-alert-telegram.html",
       "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-prize-alert-telegram.html",
       "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-      "generated_at": "2026-12-29T01:14:16Z"
+      "generated_at": "2026-12-29T22:49:19Z"
     },
     {
       "slug": "yt-codex-sg-developers-health-monitor",
@@ -331,21 +333,21 @@
       "app_url": "https://yt-codex.github.io/sg-developers-health-monitor/index.html",
       "status": "OK",
       "severity": "OK",
-      "last_run_time": "2026-12-28T13:50:33Z",
+      "last_run_time": "2026-12-29T17:39:05Z",
       "duration_seconds": null,
       "duration_human": "n/a",
-      "freshness_lag_seconds": 57.0,
-      "freshness_lag_human": "57s",
-      "max_date": "2026-12-28T13:49:33.625Z",
+      "freshness_lag_seconds": 59.0,
+      "freshness_lag_human": "59s",
+      "max_date": "2026-12-29T17:38:04.282Z",
       "schema_version": "1.0",
-      "schema_hash": "b37ef68a99eb94853efa7a909c16445753c8e8963912742b8be1a704f11af64d",
+      "schema_hash": "07d31d24d03d99099cd3828653dca3bf0ae8f76f4f0eeeebef4852b2b00fad1b",
       "row_counts": {
         "news_feeds_total": 12,
         "news_feeds_ok": 12,
         "news_feeds_error": 0,
         "news_feeds_nonempty": 12,
         "news_total_all": 1168,
-        "news_latest_90d": 277,
+        "news_latest_90d": 275,
         "news_new_items": 0,
         "macro_ok_count": 15,
         "macro_failed_count": 0,
@@ -443,26 +445,26 @@
         {
           "name": "freshness.news",
           "status": "OK",
-          "detail": "news lag=57s",
-          "metric": 57
+          "detail": "news lag=59s",
+          "metric": 59
         },
         {
           "name": "freshness.macro",
           "status": "OK",
-          "detail": "macro lag=17508s",
-          "metric": 17508
+          "detail": "macro lag=31428s",
+          "metric": 31428
         },
         {
           "name": "freshness.ratios",
           "status": "OK",
-          "detail": "ratios lag=22572s",
-          "metric": 22572
+          "detail": "ratios lag=35463s",
+          "metric": 35463
         },
         {
           "name": "freshness.overall",
           "status": "OK",
-          "detail": "lag=57s",
-          "metric": 57
+          "detail": "lag=59s",
+          "metric": 59
         },
         {
           "name": "developer.diagnostics",
@@ -476,77 +478,77 @@
       "artifact_links": [
         {
           "label": "workflow_run",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52308621215"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52576916833"
         },
         {
           "label": "input:data_meta.json",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/5a84efc12d4ecfc9a7aab36191972a2a469e5619/data/meta.json"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/95be89186100053685ee36764da49f8258c775d4/data/meta.json"
         },
         {
           "label": "input:data_news_all.json",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/5a84efc12d4ecfc9a7aab36191972a2a469e5619/data/news_all.json"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/95be89186100053685ee36764da49f8258c775d4/data/news_all.json"
         },
         {
           "label": "input:data_news_latest_90d.json",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/5a84efc12d4ecfc9a7aab36191972a2a469e5619/data/news_latest_90d.json"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/95be89186100053685ee36764da49f8258c775d4/data/news_latest_90d.json"
         },
         {
           "label": "input:data_macro_indicators.json",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/5a84efc12d4ecfc9a7aab36191972a2a469e5619/data/macro_indicators.json"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/95be89186100053685ee36764da49f8258c775d4/data/macro_indicators.json"
         },
         {
           "label": "input:data_processed_developer_ratios_history.json",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/5a84efc12d4ecfc9a7aab36191972a2a469e5619/data/processed/developer_ratios_history.json"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/95be89186100053685ee36764da49f8258c775d4/data/processed/developer_ratios_history.json"
         },
         {
           "label": "input:data_processed_developer_health_diagnostics.json",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/5a84efc12d4ecfc9a7aab36191972a2a469e5619/data/processed/developer_health_diagnostics.json"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/blob/95be89186100053685ee36764da49f8258c775d4/data/processed/developer_health_diagnostics.json"
         },
         {
           "label": "workflow:update_dashboard_data",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52248888558"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52475791405"
         },
         {
           "label": "workflow:update_macro_indicators",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52261366313"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52485881939"
         },
         {
           "label": "workflow:update_developer_news",
-          "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52308110938"
+          "url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52576684593"
         }
       ],
       "meta": {
         "repo": "yt-codex/sg-developers-health-monitor",
-        "run_id": "52308621215",
-        "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52308621215",
+        "run_id": "52576916833",
+        "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52576916833",
         "workflow": "Ops probe aggregator",
         "job": "emit-probe",
-        "sha": "5a84efc12d4ecfc9a7aab36191972a2a469e5619",
-        "generated_at_utc": "2026-12-28T13:50:31.371Z",
+        "sha": "95be89186100053685ee36764da49f8258c775d4",
+        "generated_at_utc": "2026-12-29T17:39:04.078Z",
         "workflow_conclusions": {
           "Update dashboard data": {
             "conclusion": "success",
             "status": "completed",
-            "completed_at": "2026-12-28T07:33:58Z",
-            "age_seconds": 22593,
+            "completed_at": "2026-12-29T07:47:42Z",
+            "age_seconds": 35482,
             "stale": false,
-            "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52248888558"
+            "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52475791405"
           },
           "Update macro indicators": {
             "conclusion": "success",
             "status": "completed",
-            "completed_at": "2026-12-28T08:58:08Z",
-            "age_seconds": 17543,
+            "completed_at": "2026-12-29T08:54:47Z",
+            "age_seconds": 31457,
             "stale": false,
-            "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52261366313"
+            "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52485881939"
           },
           "Update developer news": {
             "conclusion": "success",
             "status": "completed",
-            "completed_at": "2026-12-28T13:47:10Z",
-            "age_seconds": 201,
+            "completed_at": "2026-12-29T17:37:27Z",
+            "age_seconds": 97,
             "stale": false,
-            "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52308110938"
+            "run_url": "https://github.com/yt-codex/sg-developers-health-monitor/actions/runs/52576684593"
           }
         },
         "schema_signatures": {
@@ -560,16 +562,16 @@
         },
         "freshness_sources": {
           "news": {
-            "date": "2026-12-28T13:49:33.625Z",
-            "lag_seconds": 57
+            "date": "2026-12-29T17:38:04.282Z",
+            "lag_seconds": 59
           },
           "macro": {
-            "date": "2026-12-28T08:58:42.767Z",
-            "lag_seconds": 17508
+            "date": "2026-12-29T08:55:15.617Z",
+            "lag_seconds": 31428
           },
           "ratios": {
-            "date": "2026-12-28T07:34:19.129Z",
-            "lag_seconds": 22572
+            "date": "2026-12-29T07:48:01.016Z",
+            "lag_seconds": 35463
           }
         }
       },
@@ -578,7 +580,7 @@
       "detail_page": "yt-codex-sg-developers-health-monitor.html",
       "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-sg-developers-health-monitor.html",
       "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-      "generated_at": "2026-12-29T01:14:16Z"
+      "generated_at": "2026-12-29T22:49:19Z"
     },
     {
       "slug": "yt-codex-sg-listing-intelligence-dashboard",
@@ -693,7 +695,7 @@
       "detail_page": "yt-codex-sg-listing-intelligence-dashboard.html",
       "detail_url": "https://yt-codex.github.io/ops-monitor/yt-codex-sg-listing-intelligence-dashboard.html",
       "dashboard_home_url": "https://yt-codex.github.io/ops-monitor/",
-      "generated_at": "2026-12-29T01:14:16Z"
+      "generated_at": "2026-12-29T22:49:19Z"
     }
   ]
 }
