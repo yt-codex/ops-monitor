@@ -358,5 +358,15 @@
     "freshness_lag_seconds": 5307074.600363,
     "schema_hash": "641d6de65cd68382d614dcb72f59b401b7be2ddce1cae5221dc8b44b81275ab1",
     "top_warning": "None"
+  },
+  {
+    "captured_at": "2027-01-01T22:51:45Z",
+    "last_run_time": "2027-01-01T06:40:18Z",
+    "status": "WARN",
+    "severity": "WARN",
+    "duration_seconds": 4.0,
+    "freshness_lag_seconds": 0.873964,
+    "schema_hash": "641d6de65cd68382d614dcb72f59b401b7be2ddce1cae5221dc8b44b81275ab1",
+    "top_warning": "Denominator due window active but no new SingStat vintage was published."
   }
 ]
